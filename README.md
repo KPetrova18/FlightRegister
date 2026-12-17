@@ -3,11 +3,17 @@
 Java Swing приложение за показване, добавяне и изтриване на полети.
 Данните се съхраняват в MS SQL Server, а Java се свързва чрез JDBC.
 
+## Структура
+
+- `src/FlightRegister.java` — графичен интерфейс (Swing).
+- `src/Database.java` — връзка с MS SQL Server чрез JDBC.
+- `src/FlightRepository.java` — добавяне и изтриване на полети.
+- `database.sql` — създаване на базата и таблицата с полети.
+
 ## Стартиране на Mac
 
 1. Стартирайте SQL Server и изпълнете `database.sql`.
 2. В `src/Database.java` е зададен локален адрес `127.0.0.1:1435`.
-   При друг адрес или порт променете JDBC адреса.
 3. Отворете терминал в папката `FlightRegister` и изпълнете:
 
 ```zsh
